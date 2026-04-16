@@ -1,0 +1,25 @@
+{
+    "encrypted": false,
+    "items": [
+        {
+            "favorite": false,
+            "id": "52A4DFB0-F19E-4C9D-82A1-BBEE95BBEF81",
+            "login": {
+                "totp": "otpauth://totp/Amazon:alice@bitwarden.com?secret=IIO5SCP3766LMSAB5HJCQPNDCCNAZ532&issuer=Amazon&algorithm=SHA1&digits=6&period=30",
+                "username": "alice@bitwarden.com"
+            },
+            "name": "Amazon",
+            "type": 1
+        },
+        {
+            "favorite": false,
+            "id": "DC81A830-ED98-4F45-9B73-B147E40134AB",
+            "login": {
+                "totp": "otpauth://totp/Apple:alice@bitwarden.com?secret=IIO5SCQ3766LMSBB5HJCQPNDCCNAZ532&issuer=Apple&algorithm=SHA1&digits=6&period=30",
+                "username": "alice@bitwarden.com"
+            },
+            "name": "Apple",
+            "type": 1
+        }
+    ]
+}

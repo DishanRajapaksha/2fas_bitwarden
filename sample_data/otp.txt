@@ -1,0 +1,2 @@
+otpauth://totp/a@example.com?secret=AGDDE4Vdgdfgd7OFXRUKLKS7EFU&issuer=A
+otpauth://totp/b@example.com?secret=AGDDE4Vdgdfgd7OFXRUKLKS7EFU&issuer=B
